@@ -1,7 +1,5 @@
 In this article we look at the minimum tasks required to connect your application to Office 365 and call the Microsoft Graph API. We will explain the main concepts that you have to implement in your app.
 
-![Office 365 Python Connect sample screenshot](./images/web-screenshot.png)
-
 ##  Prerequisites
 
 This topic assumes the following:
